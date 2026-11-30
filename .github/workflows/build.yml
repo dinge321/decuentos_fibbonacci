@@ -21,7 +21,7 @@ jobs:
         run: python -m pip install --upgrade pyinstaller
 
       - name: Build the exe
-        run: python -m PyInstaller --onefile --windowed --name DescuentosFibonacci discount_calculator.py
+        run: python -m PyInstaller --onefile --windowed --name DescuentosFibonacci discount.py
 
       - name: Install Inno Setup
         run: choco install innosetup -y --no-progress
