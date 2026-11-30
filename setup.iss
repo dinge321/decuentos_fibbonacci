@@ -18,7 +18,7 @@ Name: "desktopicon"; Description: "Crear acceso directo en el escritorio"; Group
 
 [Files]
 Source: "dist\DescuentosFibonacci.exe"; DestDir: "{app}"; Flags: ignoreversion
-Source: "discount_calculator.py"; DestDir: "{app}"; Flags: ignoreversion
+Source: "discount.py"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
 Name: "{userdesktop}\Descuentos Fibonacci"; Filename: "{app}\DescuentosFibonacci.exe"; WorkingDir: "{app}"; Tasks: desktopicon
