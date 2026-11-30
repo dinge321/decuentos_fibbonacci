@@ -27,7 +27,8 @@ jobs:
         run: choco install innosetup -y --no-progress
 
       - name: Build the installer
-        run: '"C:\Program Files (x86)\Inno Setup 6\ISCC.exe" setup.iss'
+        run: |
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" setup.iss
 
       - name: Upload the installer
         uses: actions/upload-artifact@v4
